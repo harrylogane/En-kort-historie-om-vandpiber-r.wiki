@@ -1,0 +1,12 @@
+I mange år er Hookah rygning blevet betragtet som en kunst, der er blevet videregivet fra generation til generation i Mellemøsten. Disse vandpiber var meget almindelige i det syttende århundrede og blev ofte fundet i caféer langs de smalle gader i området. Siden da har Hookah Lines, også kendt som Narghile eller Narghila, Shisha eller Sheesha, Water-Line og Hubbly Bubbly (alt afhængigt af din placering på kloden), inspireret mange fantastiske samtaler. Emnerne inkluderede politik, religion og almindelige hverdagsemner, da pipen blev placeret i midten af en samlet gruppe, og slangen blev givet videre fra en ryger til en anden, alt imens man deltog i interessante samtaler og delte nogle generelt gode tider.  
+[Vandpiber](https://www.online-kiosken.dk/vandpiber.html)
+
+Det menes, at den allerførste Hookah Line blev udviklet ud af en kokosnødskal enten i Indien eller Persien og derefter hurtigt spredte sig til resten af den arabiske verden. Men det var i Tyrkiet, at Hookah fik de sidste justeringer og fandt sin endelige form, og den har ikke ændret sig meget i de over 350 år siden. Da det 20. århundrede kom, var Hookah Line sådan en stilikon, at high society tyrkiske kvinder blev fotograferet med deres pipa, hvilket gjorde det til et vigtigt statussymbol i processen. Vestlige kunstnere fangede Hookah-essensen ved at tilføje dets eksotiske billede i deres orientalske malerier.
+
+Hookah bruger alle fem sanser. Først er den visuelt tiltalende som en samlergenstand af kunst. Berøring er tydelig gennem rørets handling. Smag og lugt bliver opfyldt gennem rygning, og den hørbare del findes i boblende vand. En sådan kombination er absolut tilfredsstillende og afslappende for de fleste, der samles over hele planeten for at deltage i Hookah rygning.
+
+Hvad røg de i Hookah Lines?
+
+Shisha (også kendt som Tombac, Gouza, Moassel eller Sheesha) var og er det primære valg for Hookah rygere over hele verden. Denne unikke blanding af mørke Shisha blade, frugtmos, melasse eller honning og glycerin indeholder kun 0,5% nikotin og ingen tjære. Shisha-smagsvarianter er udviklet til at omfatte flere interessante blandinger som Bananasplit, Cherry Cola, Double Apple og Pina Colada. Klassiske favoritter som melon, Mango, French Vanilla og Tropical Pine vil altid have en trofast følgeskare. Mange Hookah-rygere vil lejlighedsvis vælge at tilsætte is, frugtsaft, mælk eller endda vin til vandet i glasskålen for at ændre tekstur, smag eller effekt af røgen.
+
+De seneste år har set en stigende interesse for Hookah Lines i
